@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Referral Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Referral Tracker</h2>
+
+    <label for="savedNames">Load Saved Referral:</label>
+    <select id="savedNames" onchange="loadReferral()">
+      <option value="">-- Select a candidate --</option>
+    </select>
+
+    <label for="name">Name:</label>
+    <input id="name" type="text" placeholder="e.g. Luis Perez"/>
+
+    <label for="date">Referral Date:</label>
+    <input id="date" type="date"/>
+
+    <label for="status">Status:</label>
+    <input id="status" type="text" placeholder="e.g. Application Review, Interviewing"/>
+
+    <button class="save-btn" onclick="saveReferral()">Save</button>
+    <button class="update-btn" onclick="updateStatus()">Update Status</button>
+    <button class="delete-btn" onclick="deleteReferral()">Delete</button>
+
+    <div id="result" class="result" style="display:none;"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
